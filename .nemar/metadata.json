@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
+  "description": "A BIDS derivative dataset of intracortical neural recordings from two participants with paralysis (T17 and T18) enrolled in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It contains 100 Hz binned threshold crossings and spike-band power from 384 intracortical channels across 165 blocks (about 25.9 hours), with task and trial events. Raw files, language models, and participant audio were omitted.",
+  "methods_description": "Neural activity was recorded from 384 intracortical channels and binned at 10 ms (100 Hz). Threshold crossings and spike-band power were exported as BrainVision files with task and trial events. Session dates were replaced by sequential session IDs, and microphone audio was omitted to protect participant privacy.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Jude, Justin": {
       "orcid": "0000-0002-0175-1856",
@@ -121,6 +126,29 @@
       "orcid": "0000-0001-6982-9587"
     }
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "neuroprosthesis"
+    },
+    {
+      "term": "typing"
+    },
+    {
+      "term": "paralysis"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.cz8w9gjjk",
@@ -148,49 +176,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "19.68 GB (659 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Intracortical neural recordings from two participants with tetraplegia (T17 and T18) enrolled in the BrainGate2 clinical trial, collected while they used a brain-computer interface neuroprosthesis for rapid, natural bimanual QWERTY typing. The BIDS derivative contains 165 blocks of 10 ms binned threshold crossings and spike-band power from 384 intracortical channels, about 25.9 hours in total, with task and trial events. Audio channels and calendar dates were omitted for privacy.",
-  "methods_description": "Neural signals were recorded from 384 intracortical channels and binned at 100 Hz. Threshold crossings and spike-band power were extracted and exported as BrainVision files, with task and trial events in events.tsv. Session dates were replaced by sequential session IDs.",
-  "keywords": [
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "neuroprosthesis"
-    },
-    {
-      "term": "typing"
-    },
-    {
-      "term": "tetraplegia"
-    },
-    {
-      "term": "spike-band power"
-    },
-    {
-      "term": "BrainGate2"
-    }
-  ],
-  "source_hash": "514fc1390c935a4b91e9aeb59015ff840d908c3e93fa0281ebc54d6ea529d9f5"
+  "source_hash": "8274f0ea301e6565103f80f21ededab35e26ed11a0c146bbe295194b3e130232"
 }
