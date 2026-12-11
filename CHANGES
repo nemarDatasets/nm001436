@@ -1,2 +1,5 @@
+1.0.1 2026-12-11
+  - Reconcile README and CHANGES counts to 164 unique non-duplicate neural blocks (328 BrainVision headers: 164 acq-tx + 164 acq-sbp pairs, 25.4773 unique h / 50.9546 stream h) and document omission of the 1 byte-identical duplicate upstream block (sub-T18 ses-02 task-typing run-06 == run-05).
+
 1.0.0 2026-12-11
-  - Initial BIDS-iEEG derivative conversion (2 participants, 165 blocks, 25.8937 unique h) from Dryad 10.5061/dryad.cz8w9gjjk.
+  - Initial BIDS-iEEG derivative conversion (2 participants, 164 unique blocks / 328 BrainVision headers, 25.4773 unique h) from Dryad 10.5061/dryad.cz8w9gjjk.

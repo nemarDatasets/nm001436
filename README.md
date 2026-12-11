@@ -11,8 +11,8 @@ This BIDS `ieeg` derivative dataset contains preprocessed 100 Hz (`10 ms`) intra
 
 ## Converted vs. Omitted Files
 
-- **Converted**: All `165` neural RedisMat blocks (`100 Hz`, `384` intracortical channels) for participants `sub-T17` and `sub-T18` exported as BrainVision `acq-tx` (`INT_16` threshold crossings) and `acq-sbp` (`IEEE_FLOAT_32` spike-band power) with task/trial `events.tsv` (**`25.8937` unique hours**).
-- **Omitted**: `LanguageModels.zip` (`18.55 GB`), `*.tfrecord`, diagnostic `.png` plots, `.ipynb`, `microphone_data` clinical audio channels (omitted for participant voice privacy), and raw `Data.zip`/`.mat` files were omitted; session calendar dates were replaced by sequential session IDs (`acq_time=n/a`).
+- **Converted**: `164` unique non-duplicate neural RedisMat blocks (`328` BrainVision headers: `164` `acq-tx` `INT_16` threshold-crossing + `164` `acq-sbp` `IEEE_FLOAT_32` spike-band-power complete pairs at `100 Hz`, `384` intracortical channels) for participants `sub-T17` and `sub-T18` with task/trial `events.tsv` (**`25.4773` unique block hours / `50.9546` total BrainVision stream hours**).
+- **Omitted**: `1` byte-identical duplicate source block (`sub-T18/ses-02` `task-typing` `run-06`, whose converted `.eeg` payload matches `run-05` byte-for-byte, `SHA256` `48e43ec5...`, out of the `165` upstream RedisMat blocks), plus `LanguageModels.zip` (`18.55 GB`), `*.tfrecord`, diagnostic `.png` plots, `.ipynb`, `microphone_data` clinical audio channels (omitted for participant voice privacy), and raw `Data.zip`/`.mat` files; session calendar dates were replaced by sequential session IDs (`acq_time=n/a`).
 
 ## Ethics
 
