@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001436-blue)](https://doi.org/10.82901/nemar.nm001436)
+
 # Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis
 
 ## What This Dataset Is
