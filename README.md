@@ -1,5 +1,9 @@
 # Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis
 
+## What This Dataset Is
+
+This BIDS `ieeg` derivative dataset contains preprocessed 100 Hz (`10 ms`) intracortical neural threshold crossings and spike-band power from participants `sub-T17` and `sub-T18`.
+
 ## Source & License
 
 - **Dryad Upstream**: `10.5061/dryad.cz8w9gjjk` (Version `2`, https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk) — **License: `CC0-1.0`**
