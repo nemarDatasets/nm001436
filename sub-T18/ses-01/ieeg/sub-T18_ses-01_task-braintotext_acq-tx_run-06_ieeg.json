@@ -1,0 +1,15 @@
+{
+  "TaskName": "braintotext",
+  "TaskDescription": "Do a finger sweep.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 433.76,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 384,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

@@ -1,0 +1,15 @@
+{
+  "TaskName": "typing",
+  "TaskDescription": "Runs a open loop sentences block then runs the parameterUpdater script to get thresholds and lrr weights.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 343.31,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 384,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

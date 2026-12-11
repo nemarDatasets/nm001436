@@ -1,0 +1,48 @@
+{
+  "Name": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jude, Justin",
+    "Levi Aharoni, Hadar",
+    "Acosta, Alexander",
+    "Allcroft, Shane",
+    "Nicolas, Claire",
+    "Lacayo, Bayardo",
+    "Card, Nicholas",
+    "Wairagkar, Maitreyee",
+    "Levin, Alisa",
+    "Brandman, David",
+    "Stavisky, Sergey",
+    "Willett, Francis",
+    "Williams, Ziv",
+    "Simeral, John",
+    "Hochberg, Leigh",
+    "Rubin, Daniel"
+  ],
+  "Acknowledgements": "We thank participants T17 and T18 and caregivers in the BrainGate2 clinical trial.",
+  "HowToAcknowledge": "Please cite Jude et al. (2026), Nature Neuroscience (doi:10.1038/s41593-026-02218-y) and Dryad doi:10.5061/dryad.cz8w9gjjk.",
+  "EthicsApprovals": [
+    "Permission for this study was granted by the US Food and Drug Administration and the Institutional Review Boards of Massachusetts General Hospital (MGH), Brown University and the VA Providence Healthcare System. This pilot clinical trial was approved under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (IDE G090003) (Caution-Investigational Device, Limited by Federal Law to Investigational Use)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate2 Bimanual Typing Neural Extraction Pipeline (Jude et al., 2026)",
+      "Description": "10 ms (100 Hz) binned threshold crossings and spike-band power from 384 intracortical channels across T17 and T18."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk",
+      "DOI": "doi:10.5061/dryad.cz8w9gjjk",
+      "Version": "2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk",
+    "https://doi.org/10.1038/s41593-026-02218-y",
+    "https://doi.org/10.1101/2025.04.01.25324990",
+    "https://github.com/justin-jude/typingBCI"
+  ]
+}

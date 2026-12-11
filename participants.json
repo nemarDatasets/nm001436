@@ -1,0 +1,9 @@
+{
+  "age": {
+    "Description": "Participant age withheld (n/a) for clinical trial cohort privacy",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex withheld (n/a) for clinical trial cohort privacy"
+  }
+}

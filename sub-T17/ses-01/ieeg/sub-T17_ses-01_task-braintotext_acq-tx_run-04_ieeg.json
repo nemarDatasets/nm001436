@@ -1,0 +1,15 @@
+{
+  "TaskName": "braintotext",
+  "TaskDescription": "Do a full version of the Stanford movement sweep.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 555.82,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 384,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
