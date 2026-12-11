@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T14:18:41+00:00",
+  "generated_at": "2026-12-11T14:59:51+00:00",
   "dataset_id": "nm001436",
   "dataset_title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
   "modality": "ieeg",
@@ -9,9 +9,9 @@
   "neuralreport_mode": "metadata_timeline_qc",
   "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in .venv-neuroai)); falling back to metadata+timeline QC",
   "n_subjects": 2,
-  "n_recordings": 330,
-  "n_recordings_discovered": 330,
-  "recording_hours": 51.787406,
+  "n_recordings": 328,
+  "n_recordings_discovered": 328,
+  "recording_hours": 50.954567,
   "sampling_frequencies_hz": [
     100.0
   ],
@@ -23,7 +23,7 @@
       384
     ]
   },
-  "bad_channel_fraction": 0.003093,
+  "bad_channel_fraction": 0.003112,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,
@@ -38,7 +38,7 @@
     ],
     "modality": "fast_ep",
     "dataset": {
-      "n_events": 5682,
+      "n_events": 5640,
       "event_types": [
         "Ieeg",
         "Stimulus"
@@ -206,7 +206,7 @@
       "study": "NemarBidsIeeg",
       "task": "Other",
       "device": "iEEG",
-      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T141831Z_validation.html",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T145940Z_validation.html",
       "snapshot_key": "nemarbidsieeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "1c264fcb20dddcb5",
+      "cache_root": "94dde19683d1c418",
       "complete": true
     },
-    "generated_at": "2026-12-11T14:18:31+00:00",
-    "invocation_id": "63b701c1444e47ce85e175f90f57f21d",
+    "generated_at": "2026-12-11T14:59:40+00:00",
+    "invocation_id": "4f94602f538b42c89fb6dd91d351ae7c",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002332925796508789,
-        "overview": 0.0012056976556777954,
-        "data_volume": 0.0064404308795928955,
-        "study_overview": 0.29999135434627533,
-        "sensor3d": 0.00013421475887298584,
-        "events": 0.3301065117120743,
-        "evoked": 4.410743713378906e-06,
-        "decoding": 2.16066837310791e-06,
-        "drop_grid": 2.041459083557129e-06,
-        "encoding": 1.7434358596801758e-06,
-        "connectivity": 1.8477439880371094e-06,
-        "config": 0.00470443069934845,
-        "runtime": 0.00012128055095672607
+        "verdict": 0.00016626715660095215,
+        "overview": 0.0008347183465957642,
+        "data_volume": 0.005204260349273682,
+        "study_overview": 0.33620166778564453,
+        "sensor3d": 0.0001300424337387085,
+        "events": 0.31240472197532654,
+        "evoked": 5.364418029785156e-06,
+        "decoding": 1.9371509552001953e-06,
+        "drop_grid": 1.5944242477416992e-06,
+        "encoding": 1.773238182067871e-06,
+        "connectivity": 1.341104507446289e-06,
+        "config": 0.004508659243583679,
+        "runtime": 0.00011295080184936523
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-11T14:18:31+00:00",
+      "recorded_at": "2026-12-11T14:59:40+00:00",
       "context": {
         "study": "NemarBidsIeeg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "inline",
         "analysis": "f75121dec4aa39ffdbd49bafbe5a535055a0e17a0dd5e140bc479b191196ea57"
       },
-      "total_s": 5.621404752135277,
-      "accounted_s": 5.509907141327858,
-      "overhead_s": 0.11149761080741882,
+      "total_s": 5.902076438069344,
+      "accounted_s": 5.617467507719994,
+      "overhead_s": 0.28460893034935,
       "phases": {
-        "events loading (Study.run)": 4.625082045793533,
-        "events url map": 0.17896103858947754,
-        "figures build": 0.0007165968418121338,
-        "verdict": 0.0004955530166625977,
-        "report + figures": 0.7046519070863724
+        "events loading (Study.run)": 4.7277882397174835,
+        "events url map": 0.17349159717559814,
+        "figures build": 0.0006775259971618652,
+        "verdict": 0.0003973245620727539,
+        "report + figures": 0.7151128202676773
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T141831Z_validation.single.html"
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T145940Z_validation.single.html"
   },
   "failures": []
 }
