@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
-  "description": "A BIDS derivative dataset of intracortical neural recordings from two participants with paralysis (T17 and T18) in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It provides 100 Hz (10 ms bins) threshold crossings and spike-band power from 384 intracortical channels, with task and trial event files. In total it contains 164 unique neural blocks, about 25.5 hours of recordings.",
-  "methods_description": "Neural signals were recorded from 384 intracortical channels during typing tasks in the BrainGate2 pilot clinical trial. They were binned at 10 ms (100 Hz) as threshold crossings and spike-band power, then converted from RedisMat blocks to BrainVision format with BIDS events files. Microphone audio channels were omitted for participant privacy, and session dates were replaced with sequential session IDs.",
+  "description": "This BIDS derivative dataset provides preprocessed intracortical neural recordings from two participants with paralysis (T17 and T18) enrolled in the BrainGate2 clinical trial, who used a bimanual typing brain-computer interface neuroprosthesis. It contains 100 Hz binned threshold crossings and spike-band power from 384 intracortical channels, with task and trial event annotations, across 164 recording blocks (about 25.5 unique hours). The data support research on decoding attempted typing for communication restoration.",
+  "methods_description": "Neural RedisMat blocks were converted to BrainVision format as 100 Hz (10 ms bins) threshold crossings (INT_16) and spike-band power (IEEE_FLOAT_32) from 384 intracortical channels, with task/trial events.tsv files. Duplicate blocks, audio channels, and session calendar dates were omitted or anonymized for privacy.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -128,10 +128,12 @@
   },
   "keywords": [
     {
-      "term": "intracortical recording"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "brain-computer interface"
+      "term": "intracortical recording"
     },
     {
       "term": "neuroprosthesis"
@@ -143,10 +145,10 @@
       "term": "paralysis"
     },
     {
-      "term": "spike-band power"
+      "term": "threshold crossings"
     },
     {
-      "term": "threshold crossings"
+      "term": "spike-band power"
     }
   ],
   "related_identifiers": [
@@ -194,5 +196,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "957b6dd766c66cde4f7b6b7d8cb3d66661958a7e7d77db84fd463e65d9a08fe9"
+  "source_hash": "32534e968d84c269f25b30c9c85c37068ea977676e812f92d4ab41c4ba83bf27"
 }
