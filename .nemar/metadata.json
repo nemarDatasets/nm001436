@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
-  "description": "A BIDS derivative iEEG dataset of intracortical neural activity recorded from two participants with paralysis (T17 and T18) in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It contains 100 Hz binned threshold crossings and spike-band power from 384 intracortical channels across 165 blocks (about 25.9 hours), with task and trial event annotations. The data were converted from the original Dryad deposit to BIDS.",
-  "methods_description": "Neural signals from 384 intracortical channels were preprocessed into 10 ms (100 Hz) bins of threshold crossings and spike-band power. They were exported as BrainVision files with task and trial events. Microphone audio was omitted for privacy, and session dates were replaced with sequential session IDs.",
+  "description": "A BIDS derivative dataset of intracortical neural recordings from two participants with paralysis (T17 and T18) in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It provides 100 Hz (10 ms bins) threshold crossings and spike-band power from 384 intracortical channels, with task and trial event files. In total it contains 164 unique neural blocks, about 25.5 hours of recordings.",
+  "methods_description": "Neural signals were recorded from 384 intracortical channels during typing tasks in the BrainGate2 pilot clinical trial. They were binned at 10 ms (100 Hz) as threshold crossings and spike-band power, then converted from RedisMat blocks to BrainVision format with BIDS events files. Microphone audio channels were omitted for participant privacy, and session dates were replaced with sequential session IDs.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -146,7 +146,7 @@
       "term": "spike-band power"
     },
     {
-      "term": "iEEG"
+      "term": "threshold crossings"
     }
   ],
   "related_identifiers": [
@@ -191,7 +191,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "ff6612bb30d98aee4f9d87942c1b51e18cfd4e44563fa6ee7a7078d506361262"
+  "source_hash": "957b6dd766c66cde4f7b6b7d8cb3d66661958a7e7d77db84fd463e65d9a08fe9"
 }
