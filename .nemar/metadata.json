@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
-  "description": "A BIDS derivative dataset of intracortical neural recordings from two participants with paralysis (T17 and T18) enrolled in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It contains 100 Hz binned threshold crossings and spike-band power from 384 intracortical channels across 165 blocks (about 25.9 hours), with task and trial events. Raw files, language models, and participant audio were omitted.",
-  "methods_description": "Neural activity was recorded from 384 intracortical channels and binned at 10 ms (100 Hz). Threshold crossings and spike-band power were exported as BrainVision files with task and trial events. Session dates were replaced by sequential session IDs, and microphone audio was omitted to protect participant privacy.",
+  "description": "A BIDS derivative iEEG dataset of intracortical neural activity recorded from two participants with paralysis (T17 and T18) in the BrainGate2 clinical trial, who used a bimanual typing neuroprosthesis. It contains 100 Hz binned threshold crossings and spike-band power from 384 intracortical channels across 165 blocks (about 25.9 hours), with task and trial event annotations. The data were converted from the original Dryad deposit to BIDS.",
+  "methods_description": "Neural signals from 384 intracortical channels were preprocessed into 10 ms (100 Hz) bins of threshold crossings and spike-band power. They were exported as BrainVision files with task and trial events. Microphone audio was omitted for privacy, and session dates were replaced with sequential session IDs.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -193,5 +193,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "8274f0ea301e6565103f80f21ededab35e26ed11a0c146bbe295194b3e130232"
+  "source_hash": "ff6612bb30d98aee4f9d87942c1b51e18cfd4e44563fa6ee7a7078d506361262"
 }
