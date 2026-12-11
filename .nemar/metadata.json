@@ -1,0 +1,196 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jude, Justin": {
+      "orcid": "0000-0002-0175-1856",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Levi Aharoni, Hadar": {},
+    "Acosta, Alexander": {
+      "orcid": "0009-0007-0352-8029"
+    },
+    "Allcroft, Shane": {
+      "orcid": "0000-0002-7903-5091"
+    },
+    "Nicolas, Claire": {
+      "orcid": "0000-0002-7761-3943"
+    },
+    "Lacayo, Bayardo": {
+      "orcid": "0000-0002-4796-9260"
+    },
+    "Card, Nicholas": {
+      "orcid": "0000-0002-6858-268X",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Wairagkar, Maitreyee": {
+      "orcid": "0000-0002-9546-2843",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Levin, Alisa": {
+      "orcid": "0009-0003-0517-4843"
+    },
+    "Brandman, David": {
+      "orcid": "0000-0003-3224-7019"
+    },
+    "Stavisky, Sergey": {
+      "orcid": "0000-0002-5238-0573"
+    },
+    "Willett, Francis": {
+      "orcid": "0000-0002-2652-8511",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Williams, Ziv": {
+      "orcid": "0000-0002-0017-0048"
+    },
+    "Simeral, John": {
+      "orcid": "0000-0002-6855-1963",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard Medical School",
+          "identifier": "https://ror.org/03wevmz92",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rubin, Daniel": {
+      "orcid": "0000-0001-6982-9587"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.cz8w9gjjk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41593-026-02218-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.04.01.25324990",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001436",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001436",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "19.68 GB (659 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical neural recordings from two participants with tetraplegia (T17 and T18) enrolled in the BrainGate2 clinical trial, collected while they used a brain-computer interface neuroprosthesis for rapid, natural bimanual QWERTY typing. The BIDS derivative contains 165 blocks of 10 ms binned threshold crossings and spike-band power from 384 intracortical channels, about 25.9 hours in total, with task and trial events. Audio channels and calendar dates were omitted for privacy.",
+  "methods_description": "Neural signals were recorded from 384 intracortical channels and binned at 100 Hz. Threshold crossings and spike-band power were extracted and exported as BrainVision files, with task and trial events in events.tsv. Session dates were replaced by sequential session IDs.",
+  "keywords": [
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "neuroprosthesis"
+    },
+    {
+      "term": "typing"
+    },
+    {
+      "term": "tetraplegia"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "BrainGate2"
+    }
+  ],
+  "source_hash": "514fc1390c935a4b91e9aeb59015ff840d908c3e93fa0281ebc54d6ea529d9f5"
+}
